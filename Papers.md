@@ -1,7 +1,6 @@
 **SMG02399**:
 * R. J. Ivison 1998: [A hyperluminous galaxy at z = 2.8 found in a deep submillimetre survey](http://adsabs.harvard.edu/abs/1998MNRAS.298..583I)
-* D. T. Frayer 1998: [Molecular Gas in the z = 2.8 Submillimeter Galaxy SMM 02399-0136]
-(http://adsabs.harvard.edu/abs/1998ApJ...506L...7F)
+* D. T. Frayer 1998: [Molecular Gas in the z = 2.8 Submillimeter Galaxy SMM 02399-0136](http://adsabs.harvard.edu/abs/1998ApJ...506L...7F)
 * M. Villar-Martin 1999: [UV rest frame spectroscopy of four high redshift (z > 2) active galaxies](http://adsabs.harvard.edu/abs/1999A%26A...351...47V)
 * J. Vernet and A. Cimatti 2001: [Investigating the nature of the z ≃ 2.8 submillimeter select galaxy SMM J02399–0136 with VLT spectropolarimetry]
 (http://adsabs.harvard.edu/abs/2001A%26A...380..409V)
