@@ -6,3 +6,8 @@
 * J. Vernet and A. Cimatti 2001: [Investigating the nature of the z ≃ 2.8 submillimeter select galaxy SMM J02399–0136 with VLT spectropolarimetry](http://adsabs.harvard.edu/abs/2001A%26A...380..409V)
 * R. Genzel 2003: [Spatially Resolved Millimeter Interferometry of SMM J02399-0136: AVery Massive Galaxy at z = 2.8](http://adsabs.harvard.edu/abs/2003ApJ...584..633G)
 * R. J. Ivison 2010: [Gas, dust and stars in the SCUBA galaxy, SMM J02399−0136: the EVLA reveals a colossal galactic nursery](http://adsabs.harvard.edu/abs/2010MNRAS.404..198I)
+
+**Other Reference**:
+* J. Tumlinson 2017 - an annual review of CGM: [The Circumgalactic Medium](http://www.annualreviews.org/doi/full/10.1146/annurev-astro-091916-055240)
+* P. M. Ogle 1999 - polarization of BAL: [Polarization of Broad Absorption Line QSOs. I. A Spectropolarimetric Atlas](http://adsabs.harvard.edu/abs/1999ApJS..125....1O)
+* Z. Cai 2017 - discover an ELAN: [Discovery of an Enormous Lyα Nebula in a Massive Galaxy Overdensity at z = 2.3](http://adsabs.harvard.edu/abs/2017ApJ...837...71C)
