@@ -12,4 +12,4 @@
 * P. M. Ogle 1999 - polarization of BAL: [Polarization of Broad Absorption Line QSOs. I. A Spectropolarimetric Atlas](http://adsabs.harvard.edu/abs/1999ApJS..125....1O)
 * J. Tumlinson 2017 - an annual review of CGM: [The Circumgalactic Medium](http://www.annualreviews.org/doi/full/10.1146/annurev-astro-091916-055240)
 * Z. Cai 2017 - previous successful study: [Discovery of an Enormous Lyα Nebula in a Massive Galaxy Overdensity at z = 2.3](http://adsabs.harvard.edu/abs/2017ApJ...837...71C)
-* F. A. Battaia - previous successful study: [Inspiraling Halo Accretion Mapped in Lyman-α Emission around a z ∼ 3 Quasar](https://arxiv.org/abs/1709.08228)
+* F. A. Battaia 2017 - previous successful study: [Inspiraling Halo Accretion Mapped in Lyman-α Emission around a z ∼ 3 Quasar](https://arxiv.org/abs/1709.08228)
