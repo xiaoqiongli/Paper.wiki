@@ -10,8 +10,8 @@
 **Other Reference**:
 * M. R. Santos 2004 - LRIS data reduction:[The Abundance of Low-Luminosity Lyα Emitters at High Redshift](http://adsabs.harvard.edu/abs/2004ApJ...606..683S)
 * P. M. Ogle 1999 - polarization of BAL: [Polarization of Broad Absorption Line QSOs. I. A Spectropolarimetric Atlas](http://adsabs.harvard.edu/abs/1999ApJS..125....1O)
-* C. R. Bridge 2013 - LAEs discovered by WISE[A New Population of High-z, Dusty Lyα Emitters and Blobs Discovered by WISE: Feedback Caught in the Act?](http://adsabs.harvard.edu/abs/2013ApJ...769...91B)
-* J. E. Geach 2014 - previous successful study: LAB and outflow[A Submillimeter Galaxy Illuminating its Circumgalactic Medium: Lyα Scattering in a Cold, Clumpy Outflow](http://adsabs.harvard.edu/abs/2014ApJ...793...22G)
+* C. R. Bridge 2013 - LAEs discovered by WISE: [A New Population of High-z, Dusty Lyα Emitters and Blobs Discovered by WISE: Feedback Caught in the Act?](http://adsabs.harvard.edu/abs/2013ApJ...769...91B)
+* J. E. Geach 2014 - LAB and outflow: [A Submillimeter Galaxy Illuminating its Circumgalactic Medium: Lyα Scattering in a Cold, Clumpy Outflow](http://adsabs.harvard.edu/abs/2014ApJ...793...22G)
 * J. Tumlinson 2017 - an annual review of CGM: [The Circumgalactic Medium](http://www.annualreviews.org/doi/full/10.1146/annurev-astro-091916-055240)
 * Z. Cai 2017 - previous successful study: [Discovery of an Enormous Lyα Nebula in a Massive Galaxy Overdensity at z = 2.3](http://adsabs.harvard.edu/abs/2017ApJ...837...71C)
 * F. A. Battaia 2017 - previous successful study: [Inspiraling Halo Accretion Mapped in Lyman-α Emission around a z ∼ 3 Quasar](https://arxiv.org/abs/1709.08228)
