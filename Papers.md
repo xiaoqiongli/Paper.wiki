@@ -6,6 +6,7 @@
 * J. Vernet and A. Cimatti 2001: [Investigating the nature of the z ≃ 2.8 submillimeter select galaxy SMM J02399–0136 with VLT spectropolarimetry](http://adsabs.harvard.edu/abs/2001A%26A...380..409V)
 * R. Genzel 2003: [Spatially Resolved Millimeter Interferometry of SMM J02399-0136: AVery Massive Galaxy at z = 2.8](http://adsabs.harvard.edu/abs/2003ApJ...584..633G)
 * R. J. Ivison 2010: [Gas, dust and stars in the SCUBA galaxy, SMM J02399−0136: the EVLA reveals a colossal galactic nursery](http://adsabs.harvard.edu/abs/2010MNRAS.404..198I)
+* S. Cantalupo 2014: [A cosmic web filament revealed in Lyman-α emission around a luminous high-redshift quasar](http://adsabs.harvard.edu/abs/2014Natur.506...63C)
 
 **Other Reference**:
 * M. R. Santos 2004 - LRIS data reduction:[The Abundance of Low-Luminosity Lyα Emitters at High Redshift](http://adsabs.harvard.edu/abs/2004ApJ...606..683S)
