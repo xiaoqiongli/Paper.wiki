@@ -20,18 +20,20 @@
 * J. X. Prochaska 2009 - IGM/galaxy: [Quasars Probing Quasars. III. New Clues to Feedback, Quenching, and the Physics of Massive Galaxy Formation](http://adsabs.harvard.edu/abs/2009ApJ...690.1558P)
 * J. X. Prochaska 2013 - IGM/galaxy: [A Substantial Mass of Cool, Metal-enriched Gas Surrounding the Progenitors of Modern-day Ellipticals](http://adsabs.harvard.edu/abs/2013ApJ...762L..19P)
 * M. Fumagalli 2011 - IGM/galaxy: [Absorption-line systems in simulated galaxies fed by cold streams](http://adsabs.harvard.edu/abs/2011MNRAS.418.1796F)
+* S. Cantalupo 2014 - IGM/galaxy: [A cosmic web filament revealed in Lyman-α emission around a luminous high-redshift quasar](http://adsabs.harvard.edu/abs/2014Natur.506...63C)
 * J. F. Hennawi 2006 - hydrogen absorption-line systems: [Quasars Probing Quasars. I. Optically Thick Absorbers near Luminous Quasars](http://adsabs.harvard.edu/abs/2006ApJ...651...61H)
 * J. F. Hennawi 2007 - hydrogen absorption-line systems: [Quasars Probing Quasars. II. The Anisotropic Clustering of Optically Thick Absorbers around Quasars](http://adsabs.harvard.edu/abs/2007ApJ...655..735H)
 * J. X. Prochaska 2013 - hydrogen absorption-line systems: [Quasars Probing Quasars. VI. Excess H I Absorption within One Proper Mpc of z ~ 2 Quasars](http://adsabs.harvard.edu/abs/2013ApJ...776..136P)
 * Z. Cai 2016 - hydrogen absorption-line systems: [Mapping the Most Massive Overdensity Through Hydrogen (MAMMOTH) I: Methodology](http://adsabs.harvard.edu/abs/2016ApJ...833..135C)
-
-
+* Z. Cai 2017 - diffuse Lya emission: [Discovery of an Enormous Lyα Nebula in a Massive Galaxy Overdensity at z = 2.3](http://adsabs.harvard.edu/abs/2017ApJ...837...71C)
+* F. A. Battaia 2017 - diffuse Lya emission: [Inspiraling Halo Accretion Mapped in Lyman-α Emission around a z ∼ 3 Quasar](https://arxiv.org/abs/1709.08228)
+* A. Gould 1996 - fluorescence process: [Imaging the Forest of Lyman Limit Systems](http://adsabs.harvard.edu/abs/1996ApJ...468..462G)
+* L. Binette 1993 - fluorescence process: [Lyman alpha emission from thick clouds photoionized by the metagalactic radiation](http://adsabs.harvard.edu/abs/1993AJ....105..797B)
+* C. J. Hogan 1993 - fluorescence process: [Lyman-alpha emission from the Lyman-alpha forest](http://adsabs.harvard.edu/abs/1987MNRAS.225P...1H)
 
 **Other Reference**:
 * C. R. Bridge 2013 - LAEs discovered by WISE: [A New Population of High-z, Dusty Lyα Emitters and Blobs Discovered by WISE: Feedback Caught in the Act?](http://adsabs.harvard.edu/abs/2013ApJ...769...91B)
 * J. E. Geach 2014 - LAB and outflow: [A Submillimeter Galaxy Illuminating its Circumgalactic Medium: Lyα Scattering in a Cold, Clumpy Outflow](http://adsabs.harvard.edu/abs/2014ApJ...793...22G)
-* Z. Cai 2017 - previous successful study: [Discovery of an Enormous Lyα Nebula in a Massive Galaxy Overdensity at z = 2.3](http://adsabs.harvard.edu/abs/2017ApJ...837...71C)
-* F. A. Battaia 2017 - previous successful study: [Inspiraling Halo Accretion Mapped in Lyman-α Emission around a z ∼ 3 Quasar](https://arxiv.org/abs/1709.08228)
 * M. D. Gregg 2002 - Type II QSO template: [The Reddest Quasars](http://adsabs.harvard.edu/abs/2002ApJ...564..133G)
 * M. Polletta 2007 - Type II QSO template: [Spectral Energy Distributions of Hard X-Ray Selected Active Galactic Nuclei in the XMM-Newton Medium Deep Survey](http://adsabs.harvard.edu/abs/2007ApJ...663...81P)
 * E. Lusso 2015 - UV continuum: [The first ultraviolet quasar-stacked spectrum at z~2.4 from WFC3](http://adsabs.harvard.edu/abs/2015MNRAS.449.4204L)
