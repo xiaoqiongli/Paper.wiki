@@ -16,6 +16,16 @@
 * S. Cantalupo 2005 - simulation: [Fluorescent Lyα Emission from the High-Redshift Intergalactic Medium](http://adsabs.harvard.edu/abs/2005ApJ...628...61C)
 * J. A. Kollmeier 2010 - simulation: [Lyα Emission from Cosmic Structure. I. Fluorescence](http://adsabs.harvard.edu/abs/2010ApJ...708.1048K)
 
+**Introduction**:
+* J. X. Prochaska 2009 - IGM/galaxy: [Quasars Probing Quasars. III. New Clues to Feedback, Quenching, and the Physics of Massive Galaxy Formation](http://adsabs.harvard.edu/abs/2009ApJ...690.1558P)
+* J. X. Prochaska 2013 - IGM/galaxy: [A Substantial Mass of Cool, Metal-enriched Gas Surrounding the Progenitors of Modern-day Ellipticals](http://adsabs.harvard.edu/abs/2013ApJ...762L..19P)
+* M. Fumagalli 2011 - IGM/galaxy: [Absorption-line systems in simulated galaxies fed by cold streams](http://adsabs.harvard.edu/abs/2011MNRAS.418.1796F)
+* J. F. Hennawi 2006 - hydrogen absorption-line systems: [Quasars Probing Quasars. I. Optically Thick Absorbers near Luminous Quasars](http://adsabs.harvard.edu/abs/2006ApJ...651...61H)
+* J. F. Hennawi 2007 - hydrogen absorption-line systems: [Quasars Probing Quasars. II. The Anisotropic Clustering of Optically Thick Absorbers around Quasars](http://adsabs.harvard.edu/abs/2007ApJ...655..735H)
+* J. X. Prochaska 2013 - hydrogen absorption-line systems: [Quasars Probing Quasars. VI. Excess H I Absorption within One Proper Mpc of z ~ 2 Quasars](http://adsabs.harvard.edu/abs/2013ApJ...776..136P)
+* Z. Cai 2016 - hydrogen absorption-line systems: [Mapping the Most Massive Overdensity Through Hydrogen (MAMMOTH) I: Methodology](http://adsabs.harvard.edu/abs/2016ApJ...833..135C)
+
+
 
 **Other Reference**:
 * C. R. Bridge 2013 - LAEs discovered by WISE: [A New Population of High-z, Dusty Lyα Emitters and Blobs Discovered by WISE: Feedback Caught in the Act?](http://adsabs.harvard.edu/abs/2013ApJ...769...91B)
